@@ -1,0 +1,62 @@
+Device: cuda
+Best epoch: 7
+Best validation F1: 0.6463942084281067
+Evaluated 20/82 batches
+Evaluated 40/82 batches
+Evaluated 60/82 batches
+Evaluated 80/82 batches
+
+========== IMAGE-LEVEL RESULTS ==========
+{
+    "accuracy": 0.7365591397849462,
+    "balanced_accuracy": 0.69334499917586,
+    "macro_f1": 0.6286383703867736,
+    "weighted_f1": 0.7645286573834293
+}
+                precision    recall  f1-score   support
+
+Narrow_nonhalo       0.93      0.76      0.84      2034
+  Wide_nonhalo       0.32      0.63      0.43       346
+          Halo       0.56      0.69      0.62       224
+
+      accuracy                           0.74      2604
+     macro avg       0.61      0.69      0.63      2604
+  weighted avg       0.82      0.74      0.76      2604
+
+Confusion matrix:
+ [[1545  406   83]
+ [  91  219   36]
+ [  19   51  154]]
+
+========== EVENT-LEVEL RESULTS ==========
+Distinct events: 556
+{
+    "accuracy": 0.7931654676258992,
+    "balanced_accuracy": 0.7239411963216064,
+    "macro_f1": 0.6749565580945661,
+    "weighted_f1": 0.8115543860133936
+}
+                precision    recall  f1-score   support
+
+Narrow_nonhalo       0.94      0.82      0.88       439
+  Wide_nonhalo       0.40      0.68      0.50        72
+          Halo       0.62      0.67      0.65        45
+
+      accuracy                           0.79       556
+     macro avg       0.65      0.72      0.67       556
+  weighted avg       0.85      0.79      0.81       556
+
+Confusion matrix:
+ [[362  65  12]
+ [ 17  49   6]
+ [  5  10  30]]
+
+========== MAJORITY CLASS BASELINE ==========
+{
+    "accuracy": 0.7811059907834101,
+    "balanced_accuracy": 0.3333333333333333,
+    "macro_f1": 0.2923673997412678,
+    "weighted_f1": 0.6851097823430169
+}
+
+All evaluation results saved to: /mnt/divya/CME_Research/checkpoints/morphology_resnet18

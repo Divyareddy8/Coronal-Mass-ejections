@@ -1,0 +1,69 @@
+Unique CME events: 8954
+Raw analysis records: 8124
+Unique IPS events: 1313
+Earth IPS events: 632
+CMEs with explicit Earth IPS links: 520
+
+========== ANALYSIS STATUS ==========
+analysis_status
+selected     7582
+missing      1148
+ambiguous     224
+Name: count, dtype: int64
+
+========== LABEL STATUS ==========
+label_status
+unverified                   8434
+unique_linked_earth_shock     318
+multiple_cme_sources          185
+transit_outside_range          16
+multiple_shock_links            1
+Name: count, dtype: int64
+
+========== FEATURE AVAILABILITY ==========
+speed_kms         7582
+latitude          7582
+longitude         7582
+half_angle_deg    7582
+dtype: int64
+
+Events with valid features: 7487
+
+========== DATASET SUMMARY ==========
+Total CME events: 8954
+Unique linked Earth arrivals: 318
+Usable arrival candidates: 275
+Unknown impact labels: 8636
+
+========== ARRIVAL STATISTICS ==========
+count    275.000000
+mean      77.050848
+std       19.883625
+min       34.500000
+25%       63.358333
+50%       74.983333
+75%       92.383333
+max      118.983333
+Name: transit_hours, dtype: float64
+
+========== YEARLY ARRIVAL COUNTS ==========
+year
+2010     5
+2011    21
+2012    16
+2013    15
+2014    24
+2015    18
+2016    10
+2017     7
+2018     3
+2019     7
+2020     4
+2021    23
+2022    32
+2023    41
+2024    27
+2025    22
+dtype: int64
+
+Saved files to: /mnt/divya/CME_Research/manifests/impact

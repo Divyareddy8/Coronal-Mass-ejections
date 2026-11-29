@@ -1,0 +1,27 @@
+Available columns: ['event_id', 'onset', 'year', 'source_location', 'speed_kms', 'latitude', 'longitude', 'half_angle_deg', 'time21_5', 'analysis_submission_time', 'analysis_status', 'earth_ips_id', 'earth_ips_count', 'impact', 'arrival_time', 'transit_hours', 'transit_from_21_5_hours', 'label_status', 'cme_link', 'analysis_link', 'valid_features', 'linked_shock_locations', 'other_spacecraft_links', 'other_ips_ids', 'earth_shocks_in_window', 'candidate_impact', 'candidate_status', 'icme_date_range_available', 'icme_window_count', 'icme_candidate_ids', 'matched_icme_id', 'arrival_difference_hours', 'crosscheck_status']
+
+========== TRAIN ==========
+Total: 241
+impact_label
+1    127
+0    114
+Name: count, dtype: int64
+
+========== VAL ==========
+Total: 68
+impact_label
+1    59
+0     9
+Name: count, dtype: int64
+
+========== TEST ==========
+Total: 98
+impact_label
+1    90
+0     8
+Name: count, dtype: int64
+
+Features: ['speed', 'latitude', 'longitude', 'half_angle', 'abs_longitude', 'abs_latitude', 'earth_axis_angle', 'angular_margin', 'log_speed']
+Event leakage check: PASSED
+Total samples: 407
+Saved to: /mnt/divya/CME_Research/manifests/impact/training

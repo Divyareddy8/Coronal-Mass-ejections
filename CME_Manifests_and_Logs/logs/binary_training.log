@@ -1,0 +1,169 @@
+Device: cuda
+GPU: NVIDIA GeForce RTX 2080 Ti
+Train images: 16673
+Validation images: 2429
+Test images: 2784
+Class weights: [2.5841598510742188, 0.619952380657196]
+Epoch 1/20 Batch 100/522 Loss 0.4739
+Epoch 1/20 Batch 200/522 Loss 0.5090
+Epoch 1/20 Batch 300/522 Loss 0.4452
+Epoch 1/20 Batch 400/522 Loss 0.4609
+Epoch 1/20 Batch 500/522 Loss 0.4472
+
+Epoch 1/20 Train Loss=0.5279 Train Acc=0.7045 Val Acc=0.6480 Val Macro F1=0.6344
+Saved best model
+Epoch 2/20 Batch 100/522 Loss 0.3578
+Epoch 2/20 Batch 200/522 Loss 0.5924
+Epoch 2/20 Batch 300/522 Loss 0.2719
+Epoch 2/20 Batch 400/522 Loss 0.2825
+Epoch 2/20 Batch 500/522 Loss 0.4265
+
+Epoch 2/20 Train Loss=0.4652 Train Acc=0.7539 Val Acc=0.5266 Val Macro F1=0.5250
+Epoch 3/20 Batch 100/522 Loss 0.3207
+Epoch 3/20 Batch 200/522 Loss 0.4413
+Epoch 3/20 Batch 300/522 Loss 0.4457
+Epoch 3/20 Batch 400/522 Loss 0.4617
+Epoch 3/20 Batch 500/522 Loss 0.4343
+
+Epoch 3/20 Train Loss=0.4305 Train Acc=0.7765 Val Acc=0.6793 Val Macro F1=0.6617
+Saved best model
+Epoch 4/20 Batch 100/522 Loss 0.4721
+Epoch 4/20 Batch 200/522 Loss 0.4050
+Epoch 4/20 Batch 300/522 Loss 0.2400
+Epoch 4/20 Batch 400/522 Loss 0.4442
+Epoch 4/20 Batch 500/522 Loss 0.3783
+
+Epoch 4/20 Train Loss=0.4046 Train Acc=0.7958 Val Acc=0.7044 Val Macro F1=0.6836
+Saved best model
+Epoch 5/20 Batch 100/522 Loss 0.5671
+Epoch 5/20 Batch 200/522 Loss 0.3284
+Epoch 5/20 Batch 300/522 Loss 0.2237
+Epoch 5/20 Batch 400/522 Loss 0.6649
+Epoch 5/20 Batch 500/522 Loss 0.4106
+
+Epoch 5/20 Train Loss=0.3861 Train Acc=0.8087 Val Acc=0.6072 Val Macro F1=0.5987
+Epoch 6/20 Batch 100/522 Loss 0.2644
+Epoch 6/20 Batch 200/522 Loss 0.2490
+Epoch 6/20 Batch 300/522 Loss 0.6398
+Epoch 6/20 Batch 400/522 Loss 0.2790
+Epoch 6/20 Batch 500/522 Loss 0.3644
+
+Epoch 6/20 Train Loss=0.3649 Train Acc=0.8196 Val Acc=0.7530 Val Macro F1=0.7195
+Saved best model
+Epoch 7/20 Batch 100/522 Loss 1.1905
+Epoch 7/20 Batch 200/522 Loss 0.3033
+Epoch 7/20 Batch 300/522 Loss 0.3489
+Epoch 7/20 Batch 400/522 Loss 0.2578
+Epoch 7/20 Batch 500/522 Loss 0.1970
+
+Epoch 7/20 Train Loss=0.3440 Train Acc=0.8374 Val Acc=0.6657 Val Macro F1=0.6507
+Epoch 8/20 Batch 100/522 Loss 0.4511
+Epoch 8/20 Batch 200/522 Loss 0.2730
+Epoch 8/20 Batch 300/522 Loss 0.3332
+Epoch 8/20 Batch 400/522 Loss 0.3829
+Epoch 8/20 Batch 500/522 Loss 0.2570
+
+Epoch 8/20 Train Loss=0.3195 Train Acc=0.8488 Val Acc=0.6859 Val Macro F1=0.6685
+Epoch 9/20 Batch 100/522 Loss 0.2303
+Epoch 9/20 Batch 200/522 Loss 0.1878
+Epoch 9/20 Batch 300/522 Loss 0.1727
+Epoch 9/20 Batch 400/522 Loss 0.2749
+Epoch 9/20 Batch 500/522 Loss 0.1626
+
+Epoch 9/20 Train Loss=0.2916 Train Acc=0.8620 Val Acc=0.7168 Val Macro F1=0.6948
+Epoch 10/20 Batch 100/522 Loss 0.2521
+Epoch 10/20 Batch 200/522 Loss 0.3464
+Epoch 10/20 Batch 300/522 Loss 0.2387
+Epoch 10/20 Batch 400/522 Loss 0.5557
+Epoch 10/20 Batch 500/522 Loss 0.3042
+
+Epoch 10/20 Train Loss=0.2639 Train Acc=0.8746 Val Acc=0.7386 Val Macro F1=0.7112
+Epoch 11/20 Batch 100/522 Loss 0.2106
+Epoch 11/20 Batch 200/522 Loss 0.2589
+Epoch 11/20 Batch 300/522 Loss 0.2584
+Epoch 11/20 Batch 400/522 Loss 0.2242
+Epoch 11/20 Batch 500/522 Loss 0.2727
+
+Epoch 11/20 Train Loss=0.2368 Train Acc=0.8902 Val Acc=0.6752 Val Macro F1=0.6580
+Epoch 12/20 Batch 100/522 Loss 0.1557
+Epoch 12/20 Batch 200/522 Loss 0.2187
+Epoch 12/20 Batch 300/522 Loss 0.2701
+Epoch 12/20 Batch 400/522 Loss 0.2965
+Epoch 12/20 Batch 500/522 Loss 0.2694
+
+Epoch 12/20 Train Loss=0.2032 Train Acc=0.9088 Val Acc=0.6768 Val Macro F1=0.6595
+Epoch 13/20 Batch 100/522 Loss 0.3310
+Epoch 13/20 Batch 200/522 Loss 0.1565
+Epoch 13/20 Batch 300/522 Loss 0.2167
+Epoch 13/20 Batch 400/522 Loss 0.1392
+Epoch 13/20 Batch 500/522 Loss 0.1336
+
+Epoch 13/20 Train Loss=0.1855 Train Acc=0.9183 Val Acc=0.6575 Val Macro F1=0.6374
+Epoch 14/20 Batch 100/522 Loss 0.0744
+Epoch 14/20 Batch 200/522 Loss 0.1079
+Epoch 14/20 Batch 300/522 Loss 0.0756
+Epoch 14/20 Batch 400/522 Loss 0.1168
+Epoch 14/20 Batch 500/522 Loss 0.1974
+
+Epoch 14/20 Train Loss=0.1587 Train Acc=0.9318 Val Acc=0.7077 Val Macro F1=0.6831
+Epoch 15/20 Batch 100/522 Loss 0.0526
+Epoch 15/20 Batch 200/522 Loss 0.1631
+Epoch 15/20 Batch 300/522 Loss 0.1457
+Epoch 15/20 Batch 400/522 Loss 0.1842
+Epoch 15/20 Batch 500/522 Loss 0.1966
+
+Epoch 15/20 Train Loss=0.1359 Train Acc=0.9446 Val Acc=0.7312 Val Macro F1=0.7054
+Epoch 16/20 Batch 100/522 Loss 0.1199
+Epoch 16/20 Batch 200/522 Loss 0.1029
+Epoch 16/20 Batch 300/522 Loss 0.2403
+Epoch 16/20 Batch 400/522 Loss 0.0442
+Epoch 16/20 Batch 500/522 Loss 0.1718
+
+Epoch 16/20 Train Loss=0.1136 Train Acc=0.9530 Val Acc=0.7686 Val Macro F1=0.7255
+Saved best model
+Epoch 17/20 Batch 100/522 Loss 0.0913
+Epoch 17/20 Batch 200/522 Loss 0.0137
+Epoch 17/20 Batch 300/522 Loss 0.0880
+Epoch 17/20 Batch 400/522 Loss 0.0761
+Epoch 17/20 Batch 500/522 Loss 0.0519
+
+Epoch 17/20 Train Loss=0.0990 Train Acc=0.9604 Val Acc=0.7501 Val Macro F1=0.7015
+Epoch 18/20 Batch 100/522 Loss 0.0299
+Epoch 18/20 Batch 200/522 Loss 0.0505
+Epoch 18/20 Batch 300/522 Loss 0.1135
+Epoch 18/20 Batch 400/522 Loss 0.1339
+Epoch 18/20 Batch 500/522 Loss 0.0675
+
+Epoch 18/20 Train Loss=0.0891 Train Acc=0.9640 Val Acc=0.7386 Val Macro F1=0.6987
+Epoch 19/20 Batch 100/522 Loss 0.1420
+Epoch 19/20 Batch 200/522 Loss 0.0303
+Epoch 19/20 Batch 300/522 Loss 0.0448
+Epoch 19/20 Batch 400/522 Loss 0.0746
+Epoch 19/20 Batch 500/522 Loss 0.0177
+
+Epoch 19/20 Train Loss=0.0812 Train Acc=0.9677 Val Acc=0.7410 Val Macro F1=0.7029
+Epoch 20/20 Batch 100/522 Loss 0.1031
+Epoch 20/20 Batch 200/522 Loss 0.1600
+Epoch 20/20 Batch 300/522 Loss 0.0460
+Epoch 20/20 Batch 400/522 Loss 0.0449
+Epoch 20/20 Batch 500/522 Loss 0.0431
+
+Epoch 20/20 Train Loss=0.0767 Train Acc=0.9710 Val Acc=0.7361 Val Macro F1=0.7033
+
+========== TEST RESULTS ==========
+Accuracy: 0.8588362068965517
+Macro F1: 0.518091945163244
+              precision    recall  f1-score   support
+
+     Non_CME       0.10      0.14      0.11       180
+         CME       0.94      0.91      0.92      2604
+
+    accuracy                           0.86      2784
+   macro avg       0.52      0.52      0.52      2784
+weighted avg       0.88      0.86      0.87      2784
+
+Confusion matrix:
+ [[  25  155]
+ [ 238 2366]]
+
+All results saved to: /mnt/divya/CME_Research/checkpoints/binary_resnet18

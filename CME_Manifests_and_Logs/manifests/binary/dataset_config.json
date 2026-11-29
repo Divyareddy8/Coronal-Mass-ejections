@@ -1,0 +1,15 @@
+{
+    "label_map": {
+        "Non_CME": 0,
+        "CME": 1
+    },
+    "num_classes": 2,
+    "class_weights": [
+        2.584159950402976,
+        0.6199524057410575
+    ],
+    "train_images": 16673,
+    "val_images": 2429,
+    "test_images": 2784,
+    "label_type": "weak_supervision"
+}

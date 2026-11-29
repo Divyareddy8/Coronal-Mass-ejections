@@ -1,0 +1,140 @@
+
+============================================================
+TASK: IMPACT
+============================================================
+impact train events: 160
+impact val events: 39
+impact test events: 54
+
+========== PHYSICAL ==========
+LogisticRegression {"accuracy": 0.9230769230769231, "balanced_accuracy": 0.7, "macro_f1": 0.7645875251509056, "roc_auc": 0.9941176470588236, "average_precision": 0.9991596638655463, "sensitivity": 1.0, "specificity": 0.4, "tn": 2, "fp": 3, "fn": 0, "tp": 34}
+SVM {"accuracy": 0.9230769230769231, "balanced_accuracy": 0.7, "macro_f1": 0.7645875251509056, "roc_auc": 0.9588235294117647, "average_precision": 0.9942044862460088, "sensitivity": 1.0, "specificity": 0.4, "tn": 2, "fp": 3, "fn": 0, "tp": 34}
+RandomForest {"accuracy": 0.9230769230769231, "balanced_accuracy": 0.7, "macro_f1": 0.7645875251509056, "roc_auc": 0.9882352941176471, "average_precision": 0.9983660130718954, "sensitivity": 1.0, "specificity": 0.4, "tn": 2, "fp": 3, "fn": 0, "tp": 34}
+GradientBoosting {"accuracy": 0.8974358974358975, "balanced_accuracy": 0.6, "macro_f1": 0.6388888888888888, "roc_auc": 0.9529411764705882, "average_precision": 0.9933538986847812, "sensitivity": 1.0, "specificity": 0.2, "tn": 1, "fp": 4, "fn": 0, "tp": 34}
+Selected: LogisticRegression
+
+========== IMAGE ==========
+LogisticRegression {"accuracy": 0.5897435897435898, "balanced_accuracy": 0.6794117647058824, "macro_f1": 0.5185185185185185, "roc_auc": 0.5647058823529412, "average_precision": 0.9280007358182533, "sensitivity": 0.5588235294117647, "specificity": 0.8, "tn": 4, "fp": 1, "fn": 15, "tp": 19}
+SVM {"accuracy": 0.6923076923076923, "balanced_accuracy": 0.48235294117647054, "macro_f1": 0.4776785714285714, "roc_auc": 0.5823529411764705, "average_precision": 0.9282144806731928, "sensitivity": 0.7647058823529411, "specificity": 0.2, "tn": 1, "fp": 4, "fn": 8, "tp": 26}
+RandomForest {"accuracy": 0.6153846153846154, "balanced_accuracy": 0.6088235294117648, "macro_f1": 0.5112781954887218, "roc_auc": 0.6058823529411764, "average_precision": 0.9267062734784915, "sensitivity": 0.6176470588235294, "specificity": 0.6, "tn": 3, "fp": 2, "fn": 13, "tp": 21}
+GradientBoosting {"accuracy": 0.6410256410256411, "balanced_accuracy": 0.7088235294117647, "macro_f1": 0.5568181818181818, "roc_auc": 0.7235294117647059, "average_precision": 0.9551334066349096, "sensitivity": 0.6176470588235294, "specificity": 0.8, "tn": 4, "fp": 1, "fn": 13, "tp": 21}
+Selected: GradientBoosting
+
+========== FUSION ==========
+LogisticRegression {"accuracy": 0.9230769230769231, "balanced_accuracy": 0.7, "macro_f1": 0.7645875251509056, "roc_auc": 0.9882352941176471, "average_precision": 0.9983660130718955, "sensitivity": 1.0, "specificity": 0.4, "tn": 2, "fp": 3, "fn": 0, "tp": 34}
+SVM {"accuracy": 0.8974358974358975, "balanced_accuracy": 0.6, "macro_f1": 0.6388888888888888, "roc_auc": 0.9764705882352941, "average_precision": 0.996685340802988, "sensitivity": 1.0, "specificity": 0.2, "tn": 1, "fp": 4, "fn": 0, "tp": 34}
+RandomForest {"accuracy": 0.8974358974358975, "balanced_accuracy": 0.6, "macro_f1": 0.6388888888888888, "roc_auc": 0.9882352941176471, "average_precision": 0.9983660130718955, "sensitivity": 1.0, "specificity": 0.2, "tn": 1, "fp": 4, "fn": 0, "tp": 34}
+GradientBoosting {"accuracy": 0.8974358974358975, "balanced_accuracy": 0.6, "macro_f1": 0.6388888888888888, "roc_auc": 0.95, "average_precision": 0.991996469630584, "sensitivity": 1.0, "specificity": 0.2, "tn": 1, "fp": 4, "fn": 0, "tp": 34}
+Selected: LogisticRegression
+
+========== ABLATION RESULTS ==========
+    mode              model  accuracy  balanced_accuracy  macro_f1  roc_auc  average_precision  sensitivity  specificity  tn  fp  fn  tp
+physical LogisticRegression    0.9444              0.625    0.6854    0.925             0.9940         1.00         0.25   1   3   0  50
+   image   GradientBoosting    0.7222              0.505    0.4764    0.530             0.9421         0.76         0.25   1   3  12  38
+  fusion LogisticRegression    0.9259              0.500    0.4808    0.935             0.9949         1.00         0.00   0   4   0  50
+baseline      MajorityClass    0.0741              0.500    0.0690    0.500             0.9259         0.00         1.00   4   0  50   0
+
+========== FINAL SELECTION ==========
+{
+  "task": "impact",
+  "selected_mode": "image",
+  "selected_model": "GradientBoosting",
+  "n_train": 160,
+  "n_val": 39,
+  "n_test": 54,
+  "validation_metrics": {
+    "accuracy": 0.6410256410256411,
+    "balanced_accuracy": 0.7088235294117647,
+    "macro_f1": 0.5568181818181818,
+    "roc_auc": 0.7235294117647059,
+    "average_precision": 0.9551334066349096,
+    "sensitivity": 0.6176470588235294,
+    "specificity": 0.8,
+    "tn": 4,
+    "fp": 1,
+    "fn": 13,
+    "tp": 21
+  },
+  "test_metrics": {
+    "accuracy": 0.7222222222222222,
+    "balanced_accuracy": 0.505,
+    "macro_f1": 0.4764059469941823,
+    "roc_auc": 0.53,
+    "average_precision": 0.9421390831776367,
+    "sensitivity": 0.76,
+    "specificity": 0.25,
+    "tn": 1,
+    "fp": 3,
+    "fn": 12,
+    "tp": 38
+  },
+  "experiment_type": "retrospective"
+}
+
+============================================================
+TASK: ARRIVAL
+============================================================
+arrival train events: 79
+arrival val events: 34
+arrival test events: 50
+
+========== PHYSICAL ==========
+Ridge {"MAE_hours": 12.63677590455762, "RMSE_hours": 15.987813050104023, "R2": 0.2218112016465894, "Bias_hours": -1.3664946705603431, "Within_6h_pct": 29.411764705882355, "Within_12h_pct": 58.82352941176471, "Within_24h_pct": 85.29411764705883}
+SVR {"MAE_hours": 11.854268772751258, "RMSE_hours": 15.673348368792896, "R2": 0.25212257191547083, "Bias_hours": -2.4683626676026504, "Within_6h_pct": 35.294117647058826, "Within_12h_pct": 52.94117647058824, "Within_24h_pct": 88.23529411764706}
+RandomForest {"MAE_hours": 10.854689385530051, "RMSE_hours": 14.418082873045734, "R2": 0.3671192482309835, "Bias_hours": 0.8349377835831464, "Within_6h_pct": 35.294117647058826, "Within_12h_pct": 61.76470588235294, "Within_24h_pct": 88.23529411764706}
+GradientBoosting {"MAE_hours": 11.649286508911054, "RMSE_hours": 15.053082736993877, "R2": 0.31014510571092946, "Bias_hours": 0.6802970913904337, "Within_6h_pct": 29.411764705882355, "Within_12h_pct": 61.76470588235294, "Within_24h_pct": 91.17647058823529}
+Selected: RandomForest
+
+========== IMAGE ==========
+Ridge {"MAE_hours": 13.253456973297054, "RMSE_hours": 16.334086245081103, "R2": 0.18773724242078726, "Bias_hours": 1.9364613356114901, "Within_6h_pct": 35.294117647058826, "Within_12h_pct": 44.11764705882353, "Within_24h_pct": 82.35294117647058}
+SVR {"MAE_hours": 12.543785377129309, "RMSE_hours": 15.823910583538504, "R2": 0.2376849518810753, "Bias_hours": 0.13699121235112532, "Within_6h_pct": 29.411764705882355, "Within_12h_pct": 55.88235294117647, "Within_24h_pct": 85.29411764705883}
+RandomForest {"MAE_hours": 12.510695624984754, "RMSE_hours": 15.60147738121514, "R2": 0.2589657109478637, "Bias_hours": 1.3089914705143508, "Within_6h_pct": 26.47058823529412, "Within_12h_pct": 52.94117647058824, "Within_24h_pct": 82.35294117647058}
+GradientBoosting {"MAE_hours": 12.87660359072187, "RMSE_hours": 15.741155679282324, "R2": 0.24563751817927504, "Bias_hours": 1.9381222529713664, "Within_6h_pct": 29.411764705882355, "Within_12h_pct": 52.94117647058824, "Within_24h_pct": 88.23529411764706}
+Selected: RandomForest
+
+========== FUSION ==========
+Ridge {"MAE_hours": 13.960212954019582, "RMSE_hours": 17.194573005574394, "R2": 0.09990231793830884, "Bias_hours": 2.2357374090816173, "Within_6h_pct": 35.294117647058826, "Within_12h_pct": 50.0, "Within_24h_pct": 82.35294117647058}
+SVR {"MAE_hours": 12.347004485584543, "RMSE_hours": 15.856586735084715, "R2": 0.23453336165791294, "Bias_hours": 0.4546233066341938, "Within_6h_pct": 35.294117647058826, "Within_12h_pct": 52.94117647058824, "Within_24h_pct": 85.29411764705883}
+RandomForest {"MAE_hours": 11.093734632043526, "RMSE_hours": 14.182618725263819, "R2": 0.38762181945744667, "Bias_hours": 2.346534073684534, "Within_6h_pct": 38.23529411764706, "Within_12h_pct": 61.76470588235294, "Within_24h_pct": 91.17647058823529}
+GradientBoosting {"MAE_hours": 12.111704183696235, "RMSE_hours": 14.87168110244621, "R2": 0.32667152550376655, "Bias_hours": 2.6619702141511272, "Within_6h_pct": 23.52941176470588, "Within_12h_pct": 58.82352941176471, "Within_24h_pct": 88.23529411764706}
+Selected: RandomForest
+
+========== ABLATION RESULTS ==========
+    mode            model  MAE_hours  RMSE_hours      R2  Bias_hours  Within_6h_pct  Within_12h_pct  Within_24h_pct
+physical     RandomForest    11.1560     14.4992  0.1501      0.7572           36.0            62.0            92.0
+   image     RandomForest    10.8125     14.5990  0.1383      0.4163           42.0            66.0            90.0
+  fusion     RandomForest    10.1782     13.3854  0.2756      1.4890           40.0            70.0            92.0
+baseline   TrainingMedian    12.9127     15.8753 -0.0189     -2.1647           32.0            46.0            90.0
+baseline ConstantVelocity    18.7470     22.4254 -1.0332     -7.7437           18.0            30.0            66.0
+
+========== FINAL SELECTION ==========
+{
+  "task": "arrival",
+  "selected_mode": "physical",
+  "selected_model": "RandomForest",
+  "n_train": 79,
+  "n_val": 34,
+  "n_test": 50,
+  "validation_metrics": {
+    "MAE_hours": 10.854689385530051,
+    "RMSE_hours": 14.418082873045734,
+    "R2": 0.3671192482309835,
+    "Bias_hours": 0.8349377835831464,
+    "Within_6h_pct": 35.294117647058826,
+    "Within_12h_pct": 61.76470588235294,
+    "Within_24h_pct": 88.23529411764706
+  },
+  "test_metrics": {
+    "MAE_hours": 11.156048260951819,
+    "RMSE_hours": 14.499192400390708,
+    "R2": 0.15005180310160693,
+    "Bias_hours": 0.757177912064392,
+    "Within_6h_pct": 36.0,
+    "Within_12h_pct": 62.0,
+    "Within_24h_pct": 92.0
+  },
+  "experiment_type": "retrospective"
+}
+
+ALL MULTIMODAL EXPERIMENTS COMPLETED
+Saved to: /mnt/divya/CME_Research/checkpoints/multimodal

@@ -1,0 +1,81 @@
+Training events: 126
+Validation events: 58
+Testing events: 90
+
+Training: Ridge
+
+Training: SVR
+
+Training: RandomForest
+
+Training: GradientBoosting
+
+Training: HistGradientBoosting
+
+========== VALIDATION RESULTS ==========
+               model  MAE_hours  RMSE_hours  MedianAE_hours      R2  Bias_hours  Within_6h_pct  Within_12h_pct  Within_24h_pct
+        RandomForest    10.7881     13.6252          9.6401  0.4165     -0.5891        36.2069         65.5172         93.1034
+                 SVR    11.0941     13.8234         10.2403  0.3994     -1.9872        32.7586         60.3448         93.1034
+HistGradientBoosting    11.1421     13.9515          7.9301  0.3882     -0.2321        34.4828         56.8966         93.1034
+    GradientBoosting    11.9430     14.7195          9.0830  0.3190     -1.4256        24.1379         55.1724         93.1034
+               Ridge    12.0619     14.7308         10.6049  0.3179     -3.2105        31.0345         56.8966         91.3793
+           DragBased    15.4587     17.7364         14.5710  0.0112     11.9038        15.5172         36.2069         81.0345
+              Median    16.7420     20.0516         14.9917 -0.2638     -9.1609        24.1379         37.9310         72.4138
+    ConstantVelocity    26.6639     40.3154         19.1848 -4.1088      9.2072        13.7931         29.3103         55.1724
+
+Selected best model: RandomForest
+
+========== TEST RESULTS ==========
+           model  MAE_hours  RMSE_hours  MedianAE_hours      R2  Bias_hours  Within_6h_pct  Within_12h_pct  Within_24h_pct
+          Median    13.3424     16.2626         11.6917 -0.0320     -2.8631        32.2222         51.1111         87.7778
+ConstantVelocity    20.5184     24.8872         17.0677 -1.4168     -7.7468        16.6667         28.8889         64.4444
+       DragBased    15.5701     18.4669         14.9065 -0.3307     11.6447        18.8889         38.8889         76.6667
+    RandomForest    13.0667     16.2190         11.8276 -0.0265     -0.2173        26.6667         50.0000         85.5556
+
+========== FINAL SELECTED MODEL ==========
+{
+  "best_model": "RandomForest",
+  "features": [
+    "speed_kms",
+    "latitude",
+    "longitude",
+    "half_angle_deg",
+    "earth_angular_distance",
+    "angular_margin",
+    "abs_longitude",
+    "abs_latitude"
+  ],
+  "target": "transit_from_21_5_hours",
+  "n_train": 126,
+  "n_val": 58,
+  "n_test": 90,
+  "training_median_hours": 66.7,
+  "wind_speed_kms": 400.0,
+  "gamma_per_km": 1e-07,
+  "distance_km": 134640320.7,
+  "validation_metrics": {
+    "model": "RandomForest",
+    "MAE_hours": 10.788097387481312,
+    "RMSE_hours": 13.625247235278891,
+    "MedianAE_hours": 9.640079525742404,
+    "R2": 0.4164659928169584,
+    "Bias_hours": -0.5891393135795736,
+    "Within_6h_pct": 36.206896551724135,
+    "Within_12h_pct": 65.51724137931035,
+    "Within_24h_pct": 93.10344827586206
+  },
+  "test_metrics": {
+    "MAE_hours": 13.06672239026487,
+    "RMSE_hours": 16.21900636175217,
+    "MedianAE_hours": 11.82761417803109,
+    "R2": -0.026463687831016047,
+    "Bias_hours": -0.21728045029559767,
+    "Within_6h_pct": 26.666666666666668,
+    "Within_12h_pct": 50.0,
+    "Within_24h_pct": 85.55555555555556
+  },
+  "label_type": "DONKI_unique_linked_Earth_IPS",
+  "experiment_type": "retrospective"
+}
+
+Saved results to: /mnt/divya/CME_Research/checkpoints/arrival_prediction

@@ -1,0 +1,94 @@
+Processed 2000/84275 images
+Processed 3000/84275 images
+Processed 4000/84275 images
+Processed 5000/84275 images
+Processed 6000/84275 images
+Processed 9000/84275 images
+Processed 10000/84275 images
+Processed 11000/84275 images
+Processed 12000/84275 images
+Processed 13000/84275 images
+Processed 14000/84275 images
+Processed 15000/84275 images
+Processed 16000/84275 images
+Processed 17000/84275 images
+Processed 18000/84275 images
+Processed 19000/84275 images
+Processed 20000/84275 images
+Processed 21000/84275 images
+Processed 22000/84275 images
+Processed 23000/84275 images
+Processed 24000/84275 images
+Processed 25000/84275 images
+Processed 26000/84275 images
+Processed 27000/84275 images
+Processed 28000/84275 images
+Processed 29000/84275 images
+Processed 30000/84275 images
+Processed 31000/84275 images
+SKIPPING CORRUPTED IMAGE: 20120818_1424_c2_512.jpg cannot identify image file '/mnt/divya/CME_Research/processed/c2_jpg/20120818_1424_c2_512.jpg'
+SKIPPING CORRUPTED IMAGE: 20120818_2036_c2_512.jpg image file is truncated (18 bytes not processed)
+Processed 32000/84275 images
+Processed 33000/84275 images
+Processed 34000/84275 images
+Processed 35000/84275 images
+Processed 36000/84275 images
+Processed 37000/84275 images
+Processed 38000/84275 images
+Processed 39000/84275 images
+Processed 40000/84275 images
+SKIPPING CORRUPTED IMAGE: 20140212_0836_c2_512.jpg image file is truncated (6 bytes not processed)
+SKIPPING CORRUPTED IMAGE: 20140212_0936_c2_512.jpg image file is truncated (5 bytes not processed)
+SKIPPING CORRUPTED IMAGE: 20140212_0948_c2_512.jpg image file is truncated (2 bytes not processed)
+Processed 41000/84275 images
+Processed 42000/84275 images
+Processed 43000/84275 images
+Processed 44000/84275 images
+Processed 45000/84275 images
+Processed 46000/84275 images
+Processed 47000/84275 images
+Processed 48000/84275 images
+Processed 49000/84275 images
+Processed 50000/84275 images
+Processed 51000/84275 images
+Processed 52000/84275 images
+Processed 53000/84275 images
+Processed 54000/84275 images
+Processed 55000/84275 images
+Processed 56000/84275 images
+SKIPPING CORRUPTED IMAGE: 20170406_0648_c2_512.jpg image file is truncated (30 bytes not processed)
+Processed 57000/84275 images
+Processed 58000/84275 images
+Processed 59000/84275 images
+Processed 60000/84275 images
+Processed 61000/84275 images
+Processed 62000/84275 images
+Processed 63000/84275 images
+Processed 64000/84275 images
+Processed 65000/84275 images
+Processed 66000/84275 images
+Processed 67000/84275 images
+Processed 68000/84275 images
+Processed 69000/84275 images
+Processed 70000/84275 images
+Processed 71000/84275 images
+Processed 72000/84275 images
+Processed 73000/84275 images
+Processed 74000/84275 images
+Processed 75000/84275 images
+Processed 76000/84275 images
+Processed 77000/84275 images
+Processed 78000/84275 images
+Processed 79000/84275 images
+Processed 80000/84275 images
+Processed 81000/84275 images
+Processed 82000/84275 images
+Processed 83000/84275 images
+Processed 84000/84275 images
+
+========== PREPROCESSING SUMMARY ==========
+Input JPGs: 84275
+Running differences: 82025
+Corrupted images skipped: 6
+Manifest: /mnt/divya/CME_Research/processed/historical_running_diff/manifest.csv
+Produced 82025 differences

@@ -1,0 +1,58 @@
+
+========== TRAIN ==========
+Events: 126
+Unique CMEs: 126
+Unique shocks: 126
+Earliest CME: 2010-04-03 09:54:00+00:00
+Latest CME: 2019-10-25 05:54:00+00:00
+
+Transit time statistics:
+count    126.000000
+mean      68.919444
+std       18.507829
+min       29.300000
+25%       58.000000
+50%       66.700000
+75%       81.587500
+max      110.500000
+Name: transit_from_21_5_hours, dtype: float64
+
+========== VAL ==========
+Events: 58
+Unique CMEs: 58
+Unique shocks: 58
+Earliest CME: 2020-07-09 01:24:00+00:00
+Latest CME: 2022-12-24 02:48:00+00:00
+
+Transit time statistics:
+count     58.000000
+mean      75.860920
+std       17.992349
+min       42.333333
+25%       62.262500
+50%       75.166667
+75%       92.045833
+max      106.350000
+Name: transit_from_21_5_hours, dtype: float64
+
+========== TEST ==========
+Events: 90
+Unique CMEs: 90
+Unique shocks: 90
+Earliest CME: 2023-02-11 11:12:00+00:00
+Latest CME: 2025-12-28 23:00:00+00:00
+
+Transit time statistics:
+count     90.000000
+mean      69.563148
+std       16.098251
+min       34.866667
+25%       59.912500
+50%       68.116667
+75%       81.970833
+max      103.150000
+Name: transit_from_21_5_hours, dtype: float64
+
+Event and shock leakage check: PASSED
+Excluded boundary events: 1
+Saved: /mnt/divya/CME_Research/manifests/impact/arrival_training

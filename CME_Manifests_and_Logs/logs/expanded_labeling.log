@@ -1,0 +1,80 @@
+Labeled 10000/101750
+Labeled 20000/101750
+Labeled 30000/101750
+Labeled 40000/101750
+Labeled 50000/101750
+Labeled 60000/101750
+Labeled 70000/101750
+Labeled 80000/101750
+Labeled 90000/101750
+Labeled 100000/101750
+
+========== DATASET SUMMARY ==========
+Total running differences: 101750
+
+========== ASSOCIATION STATUS ==========
+status
+unverified                62943
+single_event_candidate    31948
+multi_event_same_class     5221
+ambiguous                  1638
+Name: count, dtype: int64
+
+========== LABEL DISTRIBUTION ==========
+label
+Unverified        62943
+Narrow_nonhalo    30392
+Wide_nonhalo       4258
+Halo               2519
+Ambiguous          1638
+Name: count, dtype: int64
+
+========== SINGLE EVENT CANDIDATES ==========
+label
+Narrow_nonhalo    25236
+Wide_nonhalo       4211
+Halo               2501
+Name: count, dtype: int64
+
+========== DISTINCT CME EVENTS ==========
+label
+Halo               398
+Narrow_nonhalo    4525
+Wide_nonhalo       681
+Name: event_id, dtype: int64
+
+========== YEARLY DISTRIBUTION ==========
+label  Halo  Narrow_nonhalo  Wide_nonhalo
+year                                     
+1996      3              41             3
+1997     26             161            22
+1998     26             344            34
+1999     54             419            60
+2000     59             579            94
+2001     54             497           119
+2002     55             553            79
+2003     54             458            53
+2004     57             508            86
+2005    101             473            65
+2006     55             446            57
+2007     17             419            25
+2008      5             329            37
+2009      6             161             9
+2010     41             618            81
+2011    166            1602           336
+2012    235            1379           312
+2013    184            1588           242
+2014    274            3936           716
+2015    171            1199           197
+2016     93            1198            97
+2017     64             762           117
+2018      6             269            34
+2019      8             449            53
+2020     29             591            48
+2021     98             806           139
+2022    112            1375           297
+2023    196            1268           309
+2024    143            1607           279
+2025    109            1201           211
+
+Saved: /mnt/divya/CME_Research/manifests/expanded_image_labels.csv

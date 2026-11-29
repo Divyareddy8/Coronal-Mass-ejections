@@ -1,0 +1,34 @@
+Device: cuda
+GPU: NVIDIA GeForce RTX 2080 Ti
+Total target images: 1451
+Distinct events: 253
+Loaded morphology checkpoint
+Checkpoint epoch: 7
+Extracted 512/1451
+Extracted 1024/1451
+Extracted 1451/1451
+
+========== EXTRACTION SUMMARY ==========
+Image embedding shape: (1451, 512)
+Event embedding shape: (253, 515)
+Feature dimensions: 512
+
+Events per split:
+split
+train    160
+test      54
+val       39
+Name: count, dtype: int64
+
+Images per event:
+count    253.000000
+mean       5.735178
+std        1.443729
+min        1.000000
+25%        5.000000
+50%        6.000000
+75%        7.000000
+max        8.000000
+Name: image_count, dtype: float64
+
+Saved to: /mnt/divya/CME_Research/processed/cme_embeddings

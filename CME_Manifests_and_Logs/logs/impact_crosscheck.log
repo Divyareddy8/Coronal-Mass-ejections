@@ -1,0 +1,39 @@
+ICME catalog earliest event: 1996-05-27 15:00:00+00:00
+ICME catalog latest event: 2026-07-03 11:00:00+00:00
+
+========== CROSSCHECK RESULTS ==========
+crosscheck_status
+positive_not_corroborated      173
+negative_no_catalogued_icme    131
+positive_time_corroborated     103
+negative_possible_icme          12
+Name: count, dtype: int64
+
+========== YEARLY DISTRIBUTION ==========
+crosscheck_status  negative_no_catalogued_icme  negative_possible_icme  positive_not_corroborated  positive_time_corroborated
+year                                                                                                                         
+2010                                         1                       0                          3                           2
+2011                                        24                       3                          5                          16
+2012                                        25                       1                          6                          11
+2013                                        17                       1                          6                           9
+2014                                        24                       0                         17                           7
+2015                                         4                       0                          9                           9
+2016                                         8                       0                          6                           4
+2017                                         6                       1                          4                           3
+2018                                         2                       1                          1                           2
+2019                                         3                       0                          2                           5
+2020                                         8                       0                          3                           1
+2021                                         0                       1                         19                           4
+2022                                         1                       0                         25                           7
+2023                                         0                       0                         28                          13
+2024                                         2                       0                         20                           7
+2025                                         6                       4                         19                           3
+
+========== SPLIT DISTRIBUTION ==========
+crosscheck_status  negative_no_catalogued_icme  negative_possible_icme  positive_not_corroborated  positive_time_corroborated
+split                                                                                                                        
+test                                         8                       4                         67                          23
+train                                      114                       7                         59                          68
+val                                          9                       1                         47                          12
+
+Saved: /mnt/divya/CME_Research/manifests/impact/impact_crosschecked.csv

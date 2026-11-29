@@ -1,0 +1,65 @@
+CDAW events: 24417
+DONKI events: 8954
+
+========== MATCH STATUS ==========
+match_status
+unique_temporal_candidate    4585
+unmatched                    1866
+ambiguous_cdaw               1739
+ambiguous_donki               764
+Name: count, dtype: int64
+
+========== TIME DIFFERENCES ==========
+count    4585.000000
+mean       -8.800393
+std        20.128782
+min       -59.950000
+25%       -20.900000
+50%       -10.166667
+75%         0.100000
+max        58.116667
+Name: time_difference_minutes, dtype: float64
+
+========== IMAGE AVAILABILITY ==========
+Unique temporal matches: 4585
+Matched events with images: 712
+Total paired images: 3973
+
+========== IMAGE SPLITS ==========
+       images  events
+split                
+test     1237     227
+train    1988     352
+val       748     133
+
+========== IMPACT OVERLAP ==========
+
+ train
+Total impact events: 241
+Events with images: 59
+impact_label
+0    31
+1    28
+Name: count, dtype: int64
+
+ val
+Total impact events: 68
+Events with images: 10
+impact_label
+1    8
+0    2
+Name: count, dtype: int64
+
+ test
+Total impact events: 98
+Events with images: 6
+impact_label
+1    6
+Name: count, dtype: int64
+
+========== ARRIVAL OVERLAP ==========
+train total: 126 with images: 28
+val total: 58 with images: 8
+test total: 90 with images: 6
+
+Saved to: /mnt/divya/CME_Research/manifests/multimodal
