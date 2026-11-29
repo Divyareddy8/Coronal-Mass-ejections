@@ -1,0 +1,28 @@
+{
+  "features": [
+    "speed",
+    "latitude",
+    "longitude",
+    "half_angle",
+    "abs_longitude",
+    "abs_latitude",
+    "earth_axis_angle",
+    "angular_margin",
+    "log_speed"
+  ],
+  "target": "impact_label",
+  "label_type": "weak_supervision",
+  "prediction_target": "Earth shock association",
+  "train_years": [
+    2010,
+    2019
+  ],
+  "validation_years": [
+    2020,
+    2022
+  ],
+  "test_years": [
+    2023,
+    2025
+  ]
+}

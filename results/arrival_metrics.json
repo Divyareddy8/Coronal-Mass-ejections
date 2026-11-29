@@ -1,0 +1,44 @@
+{
+  "best_model": "RandomForest",
+  "features": [
+    "speed_kms",
+    "latitude",
+    "longitude",
+    "half_angle_deg",
+    "earth_angular_distance",
+    "angular_margin",
+    "abs_longitude",
+    "abs_latitude"
+  ],
+  "target": "transit_from_21_5_hours",
+  "n_train": 126,
+  "n_val": 58,
+  "n_test": 90,
+  "training_median_hours": 66.7,
+  "wind_speed_kms": 400.0,
+  "gamma_per_km": 1e-07,
+  "distance_km": 134640320.7,
+  "validation_metrics": {
+    "model": "RandomForest",
+    "MAE_hours": 10.788097387481312,
+    "RMSE_hours": 13.625247235278891,
+    "MedianAE_hours": 9.640079525742404,
+    "R2": 0.4164659928169584,
+    "Bias_hours": -0.5891393135795736,
+    "Within_6h_pct": 36.206896551724135,
+    "Within_12h_pct": 65.51724137931035,
+    "Within_24h_pct": 93.10344827586206
+  },
+  "test_metrics": {
+    "MAE_hours": 13.06672239026487,
+    "RMSE_hours": 16.21900636175217,
+    "MedianAE_hours": 11.82761417803109,
+    "R2": -0.026463687831016047,
+    "Bias_hours": -0.21728045029559767,
+    "Within_6h_pct": 26.666666666666668,
+    "Within_12h_pct": 50.0,
+    "Within_24h_pct": 85.55555555555556
+  },
+  "label_type": "DONKI_unique_linked_Earth_IPS",
+  "experiment_type": "retrospective"
+}

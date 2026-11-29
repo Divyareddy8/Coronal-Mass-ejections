@@ -1,0 +1,52 @@
+{
+    "best_epoch": 16,
+    "selected_threshold": 0.8699982166290283,
+    "validation": {
+        "threshold": 0.8699982166290283,
+        "accuracy": 0.723342939481268,
+        "balanced_accuracy": 0.7924245501594752,
+        "macro_f1": 0.6983634670254129,
+        "cme_precision": 0.9654088050314465,
+        "sensitivity": 0.6616379310344828,
+        "specificity": 0.9232111692844677,
+        "roc_auc": 0.8430066911897454,
+        "cme_average_precision": 0.9523728325723084,
+        "non_cme_average_precision": 0.5154826788818372,
+        "tn": 529,
+        "fp": 44,
+        "fn": 628,
+        "tp": 1228
+    },
+    "default_test": {
+        "threshold": 0.5,
+        "accuracy": 0.8584770114942529,
+        "balanced_accuracy": 0.5235535074244752,
+        "macro_f1": 0.5178597801548621,
+        "cme_precision": 0.9384920634920635,
+        "sensitivity": 0.9082181259600615,
+        "specificity": 0.1388888888888889,
+        "roc_auc": 0.7321609916367982,
+        "cme_average_precision": 0.9776105668502,
+        "non_cme_average_precision": 0.11068451874293389,
+        "tn": 25,
+        "fp": 155,
+        "fn": 239,
+        "tp": 2365
+    },
+    "optimized_test": {
+        "threshold": 0.8699982166290283,
+        "accuracy": 0.8045977011494253,
+        "balanced_accuracy": 0.5723246287762417,
+        "macro_f1": 0.5287458039751617,
+        "cme_precision": 0.9458874458874459,
+        "sensitivity": 0.8390937019969278,
+        "specificity": 0.3055555555555556,
+        "roc_auc": 0.7321609916367982,
+        "cme_average_precision": 0.9776105668502,
+        "non_cme_average_precision": 0.11068451874293389,
+        "tn": 55,
+        "fp": 125,
+        "fn": 419,
+        "tp": 2185
+    }
+}

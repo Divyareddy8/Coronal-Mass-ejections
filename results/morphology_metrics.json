@@ -1,0 +1,22 @@
+{
+    "best_epoch": 7,
+    "best_validation_macro_f1": 0.6463942084281067,
+    "image_level": {
+        "accuracy": 0.7365591397849462,
+        "balanced_accuracy": 0.69334499917586,
+        "macro_f1": 0.6286383703867736,
+        "weighted_f1": 0.7645286573834293
+    },
+    "event_level": {
+        "accuracy": 0.7931654676258992,
+        "balanced_accuracy": 0.7239411963216064,
+        "macro_f1": 0.6749565580945661,
+        "weighted_f1": 0.8115543860133936
+    },
+    "majority_baseline": {
+        "accuracy": 0.7811059907834101,
+        "balanced_accuracy": 0.3333333333333333,
+        "macro_f1": 0.2923673997412678,
+        "weighted_f1": 0.6851097823430169
+    }
+}

@@ -1,0 +1,50 @@
+{
+  "experiment_type": "retrospective_prototype",
+  "device": "cuda",
+  "number_of_images": 6,
+  "cme_detection": {
+    "mean_cme_score": 0.9999701380729675,
+    "threshold": 0.8699982166290283,
+    "prediction": "CME_candidate",
+    "frame_scores": [
+      0.9999963045120239,
+      1.0,
+      1.0,
+      0.9998267292976379,
+      0.9999977350234985,
+      1.0
+    ]
+  },
+  "morphology": {
+    "prediction": "Halo",
+    "class_scores": {
+      "Narrow_nonhalo": 0.00674145482480526,
+      "Wide_nonhalo": 0.11975730955600739,
+      "Halo": 0.873501181602478
+    }
+  },
+  "earth_shock_association": {
+    "model": "LogisticRegression",
+    "mode": "fusion",
+    "score": 0.9469405286591176,
+    "threshold": 0.5,
+    "prediction": "Impact_candidate"
+  },
+  "arrival_prediction": {
+    "model": "RandomForest",
+    "mode": "fusion",
+    "remaining_transit_hours": 56.28028865810297,
+    "reference_time_utc": "2023-02-17 22:08:00+00:00",
+    "estimated_arrival_utc": "2023-02-20 06:24:49.039169170+00:00",
+    "conditional_on_earth_arrival": true
+  },
+  "warnings": [
+    "Research prototype, not operational forecast",
+    "Impact scores are not calibrated probabilities",
+    "Negative labels are weak candidates",
+    "Arrival estimate is conditional on Earth arrival",
+    "Detection threshold was selected at frame level",
+    "All stages are reported for diagnostic purposes"
+  ],
+  "event_id": "2023-02-17T20:23:00-CME-001"
+}

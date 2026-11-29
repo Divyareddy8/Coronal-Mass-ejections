@@ -1,0 +1,64 @@
+{
+  "impact": {
+    "task": "impact",
+    "selected_mode": "image",
+    "selected_model": "GradientBoosting",
+    "n_train": 160,
+    "n_val": 39,
+    "n_test": 54,
+    "validation_metrics": {
+      "accuracy": 0.6410256410256411,
+      "balanced_accuracy": 0.7088235294117647,
+      "macro_f1": 0.5568181818181818,
+      "roc_auc": 0.7235294117647059,
+      "average_precision": 0.9551334066349096,
+      "sensitivity": 0.6176470588235294,
+      "specificity": 0.8,
+      "tn": 4,
+      "fp": 1,
+      "fn": 13,
+      "tp": 21
+    },
+    "test_metrics": {
+      "accuracy": 0.7222222222222222,
+      "balanced_accuracy": 0.505,
+      "macro_f1": 0.4764059469941823,
+      "roc_auc": 0.53,
+      "average_precision": 0.9421390831776367,
+      "sensitivity": 0.76,
+      "specificity": 0.25,
+      "tn": 1,
+      "fp": 3,
+      "fn": 12,
+      "tp": 38
+    },
+    "experiment_type": "retrospective"
+  },
+  "arrival": {
+    "task": "arrival",
+    "selected_mode": "physical",
+    "selected_model": "RandomForest",
+    "n_train": 79,
+    "n_val": 34,
+    "n_test": 50,
+    "validation_metrics": {
+      "MAE_hours": 10.854689385530051,
+      "RMSE_hours": 14.418082873045734,
+      "R2": 0.3671192482309835,
+      "Bias_hours": 0.8349377835831464,
+      "Within_6h_pct": 35.294117647058826,
+      "Within_12h_pct": 61.76470588235294,
+      "Within_24h_pct": 88.23529411764706
+    },
+    "test_metrics": {
+      "MAE_hours": 11.156048260951819,
+      "RMSE_hours": 14.499192400390708,
+      "R2": 0.15005180310160693,
+      "Bias_hours": 0.757177912064392,
+      "Within_6h_pct": 36.0,
+      "Within_12h_pct": 62.0,
+      "Within_24h_pct": 92.0
+    },
+    "experiment_type": "retrospective"
+  }
+}

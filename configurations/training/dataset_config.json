@@ -1,0 +1,16 @@
+{
+    "label_map": {
+        "Narrow_nonhalo": 0,
+        "Wide_nonhalo": 1,
+        "Halo": 2
+    },
+    "class_weights": [
+        0.4205604553699881,
+        2.5760536398467435,
+        4.272958373053702
+    ],
+    "num_classes": 3,
+    "train_images": 13447,
+    "val_images": 1856,
+    "test_images": 2604
+}
