@@ -1,0 +1,19 @@
+task,split,samples
+Morphology,train,13447
+Morphology,val,1856
+Morphology,test,2604
+Binary detection,train,16673
+Binary detection,val,2429
+Binary detection,test,2784
+Impact,train,241
+Impact,val,68
+Impact,test,98
+Arrival,train,126
+Arrival,val,58
+Arrival,test,90
+Fusion impact,train,160
+Fusion impact,val,39
+Fusion impact,test,54
+Fusion arrival,train,79
+Fusion arrival,val,34
+Fusion arrival,test,50

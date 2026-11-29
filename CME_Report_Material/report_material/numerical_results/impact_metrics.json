@@ -1,0 +1,31 @@
+{
+  "best_model": "svm",
+  "validation_balanced_accuracy": 0.7777777777777778,
+  "test_metrics": {
+    "accuracy": 0.9489795918367347,
+    "balanced_accuracy": 0.8013888888888889,
+    "macro_f1": 0.8195211786372008,
+    "roc_auc": 0.9680555555555556,
+    "average_precision": 0.9971617135506121,
+    "sensitivity": 0.9777777777777777,
+    "specificity": 0.625,
+    "tn": 5,
+    "fp": 3,
+    "fn": 2,
+    "tp": 88
+  },
+  "majority_baseline": {
+    "accuracy": 0.9183673469387755,
+    "balanced_accuracy": 0.5,
+    "macro_f1": 0.4787234042553192,
+    "roc_auc": 0.5,
+    "average_precision": 0.9183673469387755,
+    "sensitivity": 1.0,
+    "specificity": 0.0,
+    "tn": 0,
+    "fp": 8,
+    "fn": 0,
+    "tp": 90
+  },
+  "label_type": "weak_supervision"
+}
